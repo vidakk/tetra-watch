@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+*.jks
+*.keystore
+local.properties
+.idea/
+.gradle/
+build/
+bin/
+gen/
+developer_key
+*.prg
+*.prg.debug.xml
